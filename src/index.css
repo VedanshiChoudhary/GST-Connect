@@ -1,0 +1,63 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #102c54, #1769aa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+}
+
+.card {
+  background: white;
+  width: 100%;
+  max-width: 430px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+  color: #12365c;
+  text-align: center;
+}
+
+.card p {
+  text-align: center;
+  color: #555;
+}
+
+.card a {
+  color: #1769aa;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.forgot {
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+.message {
+  color: #d32f2f !important;
+}
+
+.success {
+  color: green !important;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 22px;
+  }
+}

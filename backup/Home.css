@@ -1,0 +1,393 @@
+﻿/* GST CONNECT - HOMEPAGE STYLES */
+
+.gst-home {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #263449;
+  background: #ffffff;
+  overflow-x: hidden;
+}
+
+.gst-home * {
+  box-sizing: border-box;
+}
+
+.gst-home a {
+  text-decoration: none;
+}
+
+/* HEADER */
+
+.gst-home .gst-header {
+  width: 100%;
+  min-height: 82px;
+  padding: 15px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #ffffff;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.gst-home .gst-logo {
+  color: #142c4e;
+  font-size: 23px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.gst-home .gst-logo span {
+  color: #1685c7;
+}
+
+.gst-home .gst-logo small {
+  display: block;
+  margin-top: 5px;
+  color: #718096;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.gst-home .gst-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.gst-home .gst-nav a {
+  color: #34445b;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.gst-home .gst-nav a:hover {
+  color: #1685c7;
+}
+
+.gst-home .gst-nav .login-btn,
+.gst-home .gst-nav .signup-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.gst-home .gst-nav .login-btn {
+  background: #142c4e;
+  color: #ffffff;
+}
+
+.gst-home .gst-nav .signup-btn {
+  color: #142c4e;
+  border: 1px solid #142c4e;
+}
+
+/* HERO SECTION */
+
+.gst-home .hero {
+  width: 100%;
+  min-height: 440px;
+  padding: 100px 8%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(120deg, #edf5ff, #f8fbff);
+}
+
+.gst-home .hero h1 {
+  max-width: 850px;
+  margin: 0 0 22px;
+  color: #142c4e;
+  font-size: clamp(34px, 5vw, 52px);
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.gst-home .hero p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  color: #66758a;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.gst-home .primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 28px;
+  background: #142c4e;
+  color: #ffffff;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.gst-home .primary-btn:hover {
+  background: #1685c7;
+  transform: translateY(-2px);
+}
+
+/* SERVICES */
+
+.gst-home .services {
+  width: 100%;
+  padding: 75px 8%;
+  text-align: center;
+  background: #ffffff;
+}
+
+.gst-home .services h2,
+.gst-home .about h2,
+.gst-home .contact h2 {
+  margin: 0 0 18px;
+  color: #142c4e;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.gst-home .service-container {
+  width: 100%;
+  max-width: 1150px;
+  margin: 40px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  align-items: stretch;
+}
+
+.gst-home .service-card {
+  min-height: 190px;
+  padding: 32px 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #ffffff;
+  border: 1px solid #e5ebf3;
+  border-radius: 12px;
+  box-shadow: 0 7px 24px rgba(20,44,78,0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gst-home .service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(20,44,78,0.12);
+}
+
+.gst-home .service-card h3 {
+  margin: 0 0 15px;
+  color: #142c4e;
+  font-size: 20px;
+}
+
+.gst-home .service-card p {
+  margin: 0;
+  color: #718096;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ABOUT SECTION */
+
+.gst-home .about {
+  width: 100%;
+  padding: 80px 8%;
+  background: #edf5ff;
+  text-align: center;
+}
+
+.gst-home .about p {
+  max-width: 760px;
+  margin: 20px auto 0;
+  color: #66758a;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* CONTACT SECTION */
+
+.gst-home .contact {
+  width: 100%;
+  padding: 75px 8%;
+  background: #ffffff;
+  text-align: center;
+}
+
+.gst-home .contact > p {
+  margin: 0 auto;
+  color: #718096;
+  line-height: 1.7;
+}
+
+.gst-home .contact-form {
+  width: 100%;
+  max-width: 550px;
+  margin: 35px auto 0;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #ffffff;
+  border: 1px solid #e5ebf3;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(20,44,78,0.08);
+}
+
+.gst-home .contact-form input,
+.gst-home .contact-form textarea {
+  width: 100%;
+  min-height: 48px;
+  margin: 0;
+  padding: 14px 15px;
+  border: 1px solid #dce3ed;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #263449;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  outline: none;
+}
+
+.gst-home .contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.gst-home .contact-form input:focus,
+.gst-home .contact-form textarea:focus {
+  border-color: #1685c7;
+  box-shadow: 0 0 0 3px rgba(22,133,199,0.10);
+}
+
+.gst-home .contact-form button {
+  width: 100%;
+  min-height: 48px;
+  padding: 13px;
+  border: none;
+  border-radius: 6px;
+  background: #142c4e;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.gst-home .contact-form button:hover {
+  background: #1685c7;
+}
+
+/* FOOTER */
+
+.gst-home .gst-footer {
+  width: 100%;
+  padding: 25px 8%;
+  background: #10233e;
+  color: #ffffff;
+  text-align: center;
+}
+
+.gst-home .gst-footer p {
+  margin: 0;
+  color: #d1ddeb;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .gst-home .gst-header {
+    padding: 18px 5%;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .gst-home .gst-nav {
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .gst-home .service-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .gst-home .gst-header {
+    position: relative;
+    padding: 18px 5%;
+  }
+
+  .gst-home .gst-nav {
+    width: 100%;
+    justify-content: center;
+    gap: 13px;
+  }
+
+  .gst-home .gst-nav a {
+    font-size: 13px;
+  }
+
+  .gst-home .gst-nav .login-btn,
+  .gst-home .gst-nav .signup-btn {
+    padding: 9px 13px;
+  }
+
+  .gst-home .hero {
+    min-height: 350px;
+    padding: 65px 6%;
+  }
+
+  .gst-home .hero h1 {
+    font-size: 34px;
+  }
+
+  .gst-home .hero p {
+    font-size: 15px;
+  }
+
+  .gst-home .services,
+  .gst-home .about,
+  .gst-home .contact {
+    padding: 55px 6%;
+  }
+
+  .gst-home .services h2,
+  .gst-home .about h2,
+  .gst-home .contact h2 {
+    font-size: 28px;
+  }
+
+  .gst-home .service-container {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 30px;
+  }
+
+  .gst-home .service-card {
+    min-height: 160px;
+  }
+
+  .gst-home .contact-form {
+    padding: 22px;
+  }
+}
